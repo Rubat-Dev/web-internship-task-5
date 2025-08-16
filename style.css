@@ -99,6 +99,7 @@ button {
   line-height: 1.2;
 }
 /* navbar class */
+
 .logo img {
   height: 40px;
 }
@@ -363,8 +364,10 @@ button {
     flex-direction: column;
     align-items: start;
     position: absolute;
-    top: 12%;
+    top: 10%;
     right: -100%;
+    background-color: var(--light-color);
+    padding:30px;
     transition: var(--transition);
   }
   .mobile-nav.active {
