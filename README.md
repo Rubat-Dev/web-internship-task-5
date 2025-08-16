@@ -78,7 +78,3 @@ For questions or support, please contact:
     Phone: +1 (555) 123-4567
 
     Address: 123 Tech Park, Silicon Valley, CA 94025
-
-Note: This is a template README file. Please update with your specific project details, licensing information, and contact details as needed.
-This response is AI-generated, for reference only.
-New chat
