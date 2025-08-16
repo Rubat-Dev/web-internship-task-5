@@ -396,4 +396,7 @@ button {
   .hero img {
     width: 350px;
   }
+  .about-content{
+    flex-wrap: wrap;
+  }
 }
