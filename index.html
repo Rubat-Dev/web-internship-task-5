@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CoreTech - IT Solutions</title>
+     <!-- Google Fonts -->
+     <link
+     href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+     rel="stylesheet"
+   />
+   <!-- Font Awesome -->
+   <link
+     rel="stylesheet"
+     href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+   />
+   <!-- CSS -->
+   <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar shadow">
+        <div class="nav container flex justify-between items-center px-1 py-1 flex-wrap">
+          <a href="#" class="logo">
+            <img src="./logo.png" alt="CoreTech Logo" />
+          </a>
+          <button class="mobile-menu-btn fs-1 fs-2" id="mobileMenuBtn">
+            <i class="fas fa-bars"></i>
+          </button>
+          <div class="flex gap-1 items-center mobile-nav px-1">
+          <ul class="nav-links flex fs-1 gap-1" type="none">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+           <a href="" class="btn">Get Started</a>
+         </div>
+
+          </div>
+    </nav>
+  
+  <section style="background: linear-gradient(135deg, #585ba7, #5564b9)">
+      <div class="hero container flex items-center justify-between flex-wrap gap-1" id="home">
+        <div class="hero-text">
+          <h1 class="lh-1"><span class="highlight-span">Innovative It</span> Solutions for Your Business </h1>
+          <p class="fs-1 lh-1">Helping you succeed through technology with tailored IT solutions towards your business needs, so you can focus on what you do best.</p>
+          <a href="#" class="btn">About us</a>
+          <a href="#" class="btn secondary">Get in touch</a>
+          <div class="hero-stars flex gap-2 flex-wrap">
+            <div class="star-item">
+                <h3 class="highlight-span">250+</h3>
+                <p>Happy Clients</p>
+            </div>
+            <div class="star-item">
+                <h3 class="highlight-span">99+</h3>
+                <p>Success Rate</p>
+            </div>
+            <div class="star-item">
+                <h3 class="highlight-span">24/7</h3>
+                <p>Support</p>
+            </div>
+        </div>
+        </div>
+        <img src="https://impactitsolutions.com/wp-content/uploads/team-working-on-computers.jpg" alt="Office Team">
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="about shadow" id="about">
+      <div class="container">
+        <h1 class="text-center py-1">About<span class="highlight-span"> CoreTech</span> Invocations</h1>
+        <div class="about-content flex justify-center gap-2">
+          <div class="about-text VStack gap-1" style="max-width: 600px;">
+            <p>
+              Founded in 2015, CoreTech Innovations is a leading provider of
+              cutting-edge IT solutions dedicated to transforming businesses
+              through technology. Our team of certified experts brings together
+              decades of combined experience in cloud computing, cybersecurity,
+              and enterprise software development.
+            </p>
+            <p>
+              We pride ourselves on delivering tailor-made solutions that bridge
+              the gap between business needs and technological capabilities.
+              Unlike one-size-fits-all approaches, we take the time to
+              understand your unique challenges and craft solutions that drive
+              real results.
+          </p>
+            <div class="about-features flex flex-wrap gap-1">
+              <div class="feature-item">
+                <i class="fas fa-check-circle highlight-span"></i>
+                <span>15+ Years Industry Experience</span>
+              </div>
+              <div class="feature-item">
+                <i class="fas fa-check-circle highlight-span"></i>
+                <span>Certified Technology Partners</span>
+              </div>
+
+              <div class="feature-item">
+                <i class="fas fa-check-circle highlight-span"></i>
+                <span>24/7 Support Guarantee</span>
+              </div>
+              <div class="feature-item">
+                <i class="fas fa-check-circle highlight-span"></i>
+                <span>Client-First Approach</span>
+              </div>
+            </div>
+            <a href="#" class="btn" style="width: fit-content;">Our Story</a>
+          </div>
+          <div class="about-image">
+            <img
+              src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80"
+              alt="CoreTech Team"
+            style="max-width: 600px;"/>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- services -->
+    <section class="services shadow" id="services">
+      <div class="container">
+        <div class="section-header text-center mb-3">
+          <h1 class="hero-title">Our<span class="highlight-span"> Services</span></h1>
+          <p>Comprehensive IT solutions tailored to your business needs</p>
+        </div>
+
+        <div class="service-grid">
+          <!-- Service 1 -->
+          <div class="service-card p-2 shadow">
+            <div class="service-icon flex justify-center items-center">
+              <i class="fas fa-cloud-upload-alt fs-3"></i>
+            </div>
+            <h3 class="fs-2">Cloud Solutions</h3>
+            <p>
+              Secure and scalable cloud infrastructure to power your business
+              applications and data storage needs.
+            </p>
+            <a href="#" class="service-link">
+              Learn More <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+
+          <!-- Service 2 -->
+          <div class="service-card p-2 shadow">
+            <div class="service-icon flex justify-center items-center">
+              <i class="fas fa-shield-alt fs-3"></i>
+            </div>
+            <h3 class="fs-2">Cybersecurity</h3>
+            <p>
+              Protect your business from threats with our comprehensive security
+              solutions and monitoring.
+            </p>
+            <a href="#" class="service-link">
+              Learn More <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+
+          <!-- Service 3 -->
+          <div class="service-card p-2 shadow">
+            <div class="service-icon flex justify-center items-center">
+              <i class="fas fa-network-wired fs-3"></i>
+            </div>
+            <h3 class="fs-2">AI ChatBots</h3>
+            <p>
+              Reliable and high-performance network solutions designed for your
+              business requirements.
+            </p>
+            <a href="#" class="service-link">
+              Learn More <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+
+          <!-- Service 4 -->
+          <div class="service-card p-2 shadow">
+            <div class="service-icon flex justify-center items-center">
+              <i class="fas fa-laptop-code fs-3"></i>
+            </div>
+            <h3 class="fs-2">Custom Software</h3>
+            <p>
+              Tailored software solutions built specifically for your business
+              processes and workflows.
+            </p>
+            <a href="#" class="service-link">
+              Learn More <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- contact -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <h1 class="hero-title text-center">Get<span class="highlight-span"> In Touch</span></h1>
+        <p class="text-center">Have questions or ready to start your project? Reach out to ourteam.
+        </p>
+        <div class="section-header">
+        </div>
+
+        <div class="contact-container flex justify-center items-center">
+          <div class="contact-info VStack">
+            <div class="info-item flex gap-2 items-center">
+              <div class="info-icon flex justify-center items-center fs-1">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div class="info-content">
+                <h3 class="fs-1">Our Office</h3>
+                <p>123 Tech Park, Silicon Valley, CA 94025</p>
+              </div>
+            </div>
+
+            <div class="info-item flex gap-2 items-center">
+              <div class="info-icon flex justify-center items-center fs-1">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div class="info-content">
+                <h3 class="fs-1">Email Us</h3>
+                <p>info@coretech.com</p>
+              </div>
+            </div>
+
+            <div class="info-item flex gap-2 items-center">
+              <div class="info-icon flex justify-center items-center fs-1">
+                <i class="fas fa-phone-alt"></i>
+              </div>
+              <div class="info-content">
+                <h3 class="fs-1">Call Us</h3>
+                <p>+1 (555) 123-4567</p>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form shadow" id="contactForm">
+            <div class="form-group">
+              <input type="text" id="name" name="name" required />
+              <label for="name">Your Name</label>
+              <i class="fas fa-user"></i>
+            </div>
+
+            <div class="form-group">
+              <input type="email" id="email" name="email" required />
+              <label for="email">Your Email</label>
+              <i class="fas fa-envelope"></i>
+            </div>
+
+            <div class="form-group">
+              <input type="text" id="subject" name="subject" required />
+              <label for="subject">Subject</label>
+              <i class="fas fa-tag"></i>
+            </div>
+
+            <div class="form-group">
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                required
+              ></textarea>
+              <label for="message">Your Message</label>
+              <i class="fas fa-comment"></i>
+            </div>
+
+            <button type="submit" class="btn btn-primary">
+              Send Message <i class="fas fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <a href="#" class="logo">
+              <img src="./logo.png" alt="CoreTech Logo" style="backdrop-filter: invert;" />
+            </a>
+            <p class="footer-about">
+              Innovative IT solutions to transform your business and drive
+              growth in the digital era.
+            </p>
+            <div class="social-links flex gap-1">
+              <a href="#" aria-label="Facebook" class="flex justify-center items-center"><i class="fab fa-facebook-f"></i
+              ></a>
+              <a href="#" aria-label="Twitter" class="flex justify-center items-center"
+                ><i class="fab fa-twitter"></i
+              ></a>
+              <a href="#" aria-label="LinkedIn" class="flex justify-center items-center"
+                ><i class="fab fa-linkedin-in"></i
+              ></a>
+              <a href="#" aria-label="Instagram" class="flex justify-center items-center"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="#" aria-label="YouTube" class="flex justify-center items-center"
+                ><i class="fab fa-youtube"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h3>Quick Links</h3>
+            <ul class="footer-links">
+              <li><a href="#">Home</a></li>
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Services</a></li>
+              <li><a href="#">Case Studies</a></li>
+              <li><a href="#">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Services</h3>
+            <ul class="footer-links">
+              <li><a href="#">Cloud Solutions</a></li>
+              <li><a href="#">Cybersecurity</a></li>
+              <li><a href="#">Network Infrastructure</a></li>
+              <li><a href="#">Software Development</a></li>
+              <li><a href="#">IT Consulting</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Contact Info</h3>
+            <ul class="footer-contact">
+              <li>
+                <i class="fas fa-map-marker-alt"></i> 123 Tech Park, Silicon
+                Valley, CA 94025
+              </li>
+              <li><i class="fas fa-phone-alt"></i> +1 (555) 123-4567</li>
+              <li><i class="fas fa-envelope"></i> info@coretech.com</li>
+              <li><i class="fas fa-clock"></i> Mon-Fri: 9AM - 6PM</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom flex flex-wrap justify-between items-center">
+          <p>
+            &copy; <span id="currentYear"></span> CoreTech Innovations. All
+            Rights Reserved.
+          </p>
+          <div class="footer-legal flex gap-1">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Cookie Policy</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+      <script src="./script.js"></script>
+    </body>
+</html> 
